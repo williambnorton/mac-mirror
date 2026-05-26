@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+Icon?
+*.textClipping
+
+# Swift / Xcode
+.build/
+.swiftpm/
+xcuserdata/
+*.hmap
+*.dSYM
+*.dSYM.zip
+
+# Build artifacts
+Mirror.app/
+*.iconset/
+*.icns
+build/
